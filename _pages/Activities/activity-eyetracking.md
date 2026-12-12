@@ -22,7 +22,7 @@ info:
       title: "CMake dependency download"
   models:
     - model: |
-        Download the <a href="https://visualstudio.microsoft.com/visual-cpp-build-tools/">Visual Studio installer</a> and install the "Desktop Development for C++" module.
+        Download the <a href="https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022">Visual Studio installer</a> and install the "Desktop Development for C++" module.
         <br>
         <code>pip install cmake wheel dlib opencv-python face_recognition numpy</code>
         <br>

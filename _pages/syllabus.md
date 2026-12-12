@@ -54,10 +54,10 @@ info:
     <div style="width: 100%; display: table; border-collapse:separate; border-spacing:5px;">
     <div style="width: 100%; display: table-row;">
         <div style="display: table-cell; padding:5px; width:33%;">
-            <a title="Shmuel Csaba Otto Traian, CC BY-SA 3.0 &lt;https://creativecommons.org/licenses/by-sa/3.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Linux_kernel_INPUT_OUPUT_evdev_gem_USB_framebuffer.svg"><img width="100%" alt="Linux kernel INPUT OUPUT evdev gem USB framebuffer" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Linux_kernel_INPUT_OUPUT_evdev_gem_USB_framebuffer.svg/512px-Linux_kernel_INPUT_OUPUT_evdev_gem_USB_framebuffer.svg.png"></a>
+            <a title="Shmuel Csaba Otto Traian, CC BY-SA 3.0 &lt;https://creativecommons.org/licenses/by-sa/3.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Linux_kernel_INPUT_OUPUT_evdev_gem_USB_framebuffer.svg"><img width="100%" alt="Linux kernel INPUT OUPUT evdev gem USB framebuffer" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Linux_kernel_INPUT_OUPUT_evdev_gem_USB_framebuffer.svg/1280px-Linux_kernel_INPUT_OUPUT_evdev_gem_USB_framebuffer.svg.png"></a>
         </div>
         <div style="display: table-cell; padding:5px; width:33%;">
-            <a title="Laurens R. Krol, CC0, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:EEG_10-10_system_with_additional_information.svg"><img width="100%" alt="EEG 10-10 system with additional information" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/EEG_10-10_system_with_additional_information.svg/512px-EEG_10-10_system_with_additional_information.svg.png"></a>
+            <a title="Laurens R. Krol, CC0, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:EEG_10-10_system_with_additional_information.svg"><img width="100%" alt="EEG 10-10 system with additional information" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/EEG_10-10_system_with_additional_information.svg/1280px-EEG_10-10_system_with_additional_information.svg.png"></a>
         </div>
         <div style="display: table-cell; padding:5px; width:33%;">
             <img width="100%" style="display:block;" alt="SimBaby Wireless Respiratory Analysis with the Smart Fabric Bellyband" src="https://www.billmongan.com/files/media/software-iotframework/simbaby.jpg">
@@ -235,7 +235,7 @@ schedule:
     link: "Activities/HumanFactors"
     readings:
       - rtitle: "Types of Dark Patterns"
-        rlink: "https://www.darkpatterns.org/types-of-dark-pattern"
+        rlink: "https://web.archive.org/web/20180502120847/https://darkpatterns.org/types-of-dark-pattern"
       - rtitle: "Dark Patterns - the Worst Counterexamples of User Experience Design"
         rlink: "https://medium.com/@maud.im.marechal/darkpatterns-c938502cee49"
       - rtitle: "A cartoon Mark Zuckerberg toured hurricane-struck Puerto Rico in virtual reality"
@@ -421,7 +421,7 @@ schedule:
       - rtitle: "Norman Ch. 5"
         rlink: false
       - rtitle: "Norman and Nielson - Gestural Interfaces: A Step Backward In Usability"
-        rlink: "http://manoa.hawaii.edu/hci/readings/interactions2010_norman_nielsen.pdf"
+        rlink: "https://web.archive.org/web/20240607035239/http://manoa.hawaii.edu/hci/readings/interactions2010_norman_nielsen.pdf"
   - week: "10"
     date: "1"
     title: "Ethical Considerations"

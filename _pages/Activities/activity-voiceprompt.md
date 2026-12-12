@@ -12,15 +12,15 @@ info:
   models:
     - model: |
         <script type="syntaxhighlighter" class="brush: python"><![CDATA[
-        # https://github.com/acgrissom/courses/blob/master/2020-hci/hw1_voiceui.md
-        # https://github.com/acgrissom/courses/blob/master/2020-hci/code/recognize_speech.py
+        # https://github.com/acgrissom/courses/blob/master/2020-hci/hw1_voiceui.md (link no longer available)
+        # https://github.com/acgrissom/courses/blob/master/2020-hci/code/recognize_speech.py (link no longer available)
         # on linux: sudo apt install portaudio19-dev libespeak-dev libespeak1
         # on mac: brew install portaudio
         # on linux/windows: pip3 install git+https://github.com/BillJr99/pyttsx3.git
         # on mac: pip3 install py3-tts (pip3 install pyobjc followed by pyttsx3 might also work)
         # pip3 install pyaudio speechrecognition disutils setuptools
         # alternatively: pip3 install pipwin pypiwin32 && python -m pipwin install pyaudio
-        # Install Visual C++ Tools on Windows https://visualstudio.microsoft.com/visual-cpp-build-tools/
+        # Install Visual C++ Tools on Windows https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022
           
         import speech_recognition as sr
         import pyttsx3
@@ -70,15 +70,15 @@ info:
         ]]></script>   
         <br>
         <script type="syntaxhighlighter" class="brush: python"><![CDATA[
-        # https://github.com/acgrissom/courses/blob/master/2020-hci/hw1_voiceui.md
-        # https://github.com/acgrissom/courses/blob/master/2020-hci/code/recognize_speech.py
+        # https://github.com/acgrissom/courses/blob/master/2020-hci/hw1_voiceui.md (link no longer available)
+        # https://github.com/acgrissom/courses/blob/master/2020-hci/code/recognize_speech.py (link no longer available)
         # on linux: sudo apt install portaudio19-dev libespeak-dev libespeak1
         # on mac: brew install portaudio
         # on linux/windows: pip3 install git+https://github.com/BillJr99/pyttsx3.git
         # on mac: pip3 install py3-tts (pip3 install pyobjc followed by pyttsx3 might also work)
         # pip3 install pyaudio speechrecognition disutils setuptools
         # alternatively: pip3 install pipwin pypiwin32 && python -m pipwin install pyaudio
-        # Install Visual C++ Tools on Windows https://visualstudio.microsoft.com/visual-cpp-build-tools/
+        # Install Visual C++ Tools on Windows https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022
 
         import speech_recognition as sr
         import pyttsx3

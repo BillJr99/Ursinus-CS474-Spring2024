@@ -16,7 +16,7 @@ info:
       title: "Fresh Cambridge Analytica leak 'shows global manipulation is out of control'"      
     - link: "https://www.theguardian.com/uk-news/2020/jan/04/cambridge-analytica-data-leak-global-election-manipulation"
       title: "Dark Patterns - the Worst Counterexamples of User Experience Design"
-    - link: "https://www.darkpatterns.org/types-of-dark-pattern"
+    - link: "https://web.archive.org/web/20180502120847/https://darkpatterns.org/types-of-dark-pattern"
       title: "Types of Dark Patterns"
       
   models:
@@ -32,7 +32,7 @@ info:
     - model: |
         <img src="https://static.scientificamerican.com/sciam/cache/file/01E7FF34-0BE9-4D4E-8A9AD915B3A8E146_source.png?w=590&h=800&EBA6CE72-3658-49DF-89E1B976C04931A4" alt="A Snopes.com screenshot on a Scientific American article discussing a fake news post claiming that the Pope endorsed a US presidential candidate.">
         <br>
-        <a title="Lord Belbury, CC BY-SA 4.0 &lt;https://creativecommons.org/licenses/by-sa/4.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Clickjacking.png"><img width="512" alt="Clickjacking" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Clickjacking.png/512px-Clickjacking.png"></a>
+        <a title="Lord Belbury, CC BY-SA 4.0 &lt;https://creativecommons.org/licenses/by-sa/4.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Clickjacking.png"><img width="512" alt="Clickjacking" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Clickjacking.png/1280px-Clickjacking.png"></a>
         <br>
         <a title="Andrew Levine, Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:PhishingTrustedBank.png"><img width="512" alt="PhishingTrustedBank" src="https://upload.wikimedia.org/wikipedia/commons/d/d0/PhishingTrustedBank.png"></a>
         <br>
@@ -41,7 +41,7 @@ info:
       questions:
         - "How do people exploit human behaviors and needs?"
     - model: |
-        <a href="https://www.darkpatterns.org/types-of-dark-pattern">Types of Dark Patterns</a>
+        <a href="https://web.archive.org/web/20180502120847/https://darkpatterns.org/types-of-dark-pattern">Types of Dark Patterns</a>
         <br>
         <img src="../images/usps-dark-pattern/USPS-foia-portal-404.gif" alt="Screencast of the USPS FOIA portal with links to required documents that lead to 404 not found pages">
       title: Dark Patterns
