@@ -12,8 +12,8 @@ info:
   models:
     - model: |
         <script type="syntaxhighlighter" class="brush: python"><![CDATA[
-        # https://github.com/acgrissom/courses/blob/master/2020-hci/hw1_voiceui.md (link no longer available)
-        # https://github.com/acgrissom/courses/blob/master/2020-hci/code/recognize_speech.py (link no longer available)
+        # https://github.com/acgrissom/courses/blob/master/2020-hci/hw1_voiceui.md
+        # https://github.com/acgrissom/courses/blob/master/2020-hci/code/recognize_speech.py
         # on linux: sudo apt install portaudio19-dev libespeak-dev libespeak1
         # on mac: brew install portaudio
         # on linux/windows: pip3 install git+https://github.com/BillJr99/pyttsx3.git
@@ -70,8 +70,8 @@ info:
         ]]></script>   
         <br>
         <script type="syntaxhighlighter" class="brush: python"><![CDATA[
-        # https://github.com/acgrissom/courses/blob/master/2020-hci/hw1_voiceui.md (link no longer available)
-        # https://github.com/acgrissom/courses/blob/master/2020-hci/code/recognize_speech.py (link no longer available)
+        # https://github.com/acgrissom/courses/blob/master/2020-hci/hw1_voiceui.md
+        # https://github.com/acgrissom/courses/blob/master/2020-hci/code/recognize_speech.py
         # on linux: sudo apt install portaudio19-dev libespeak-dev libespeak1
         # on mac: brew install portaudio
         # on linux/windows: pip3 install git+https://github.com/BillJr99/pyttsx3.git
